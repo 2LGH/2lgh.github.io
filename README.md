@@ -1,3 +1,3 @@
 # Mis Arcas — versión web
 
-https://2lgh.github.io/ — build de la app (v0.24.8). Solo archivos compilados; cada persona guarda sus datos en su propio navegador, cifrados con su PIN. Nada se sube a ningún servidor.
+https://2lgh.github.io/ — build de la app (v0.24.9). Solo archivos compilados; cada persona guarda sus datos en su propio navegador, cifrados con su PIN. Nada se sube a ningún servidor.
